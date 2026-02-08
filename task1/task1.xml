@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE timeTable SYSTEM "task1.dtd">
+<timeTable>
+  <complexes>
+    <complex code="C1">
+      <name>Главный корпус</name>
+      <address>ул. Ленина, 10</address>
+    </complex>
+    <complex code="C2">
+      <name>Спортивный комплекс</name>
+      <address>ул. Победы, 25</address>
+    </complex>
+  </complexes>
+  <lessons>
+    <lesson no="1" complex="C1">
+      <date>2026-02-02</date>
+      <time>09:00</time>
+    </lesson>
+    <lesson no="2" complex="C2">
+      <date>2026-02-03</date>
+      <time>11:30</time>
+    </lesson>
+  </lessons>
+</timeTable>

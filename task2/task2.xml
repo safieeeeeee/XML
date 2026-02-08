@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<notebook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="task2.xsd">
+  <offices>
+    <office code="O1">Main Office</office>
+    <office code="O2">Branch Office</office>
+  </offices>
+  <person id="P1" office="O1">
+    <name>
+      <first>Ivan</first>
+      <surname>Petrov</surname>
+    </name>
+    <address>
+      <street>Lenina 10</street>
+      <index>123456</index>
+      <city>Novgorod</city>
+    </address>
+    <phones>
+      <phone type="work">123-45-67</phone>
+      <phone type="home">987-65-43</phone>
+    </phones>
+  </person>
+  <person id="P2" office="O2">
+    <name>
+      <first>Anna</first>
+      <surname>Sidorova</surname>
+    </name>
+    <address>
+      <city>Perm</city>
+      <street>Sovetskaya 5</street>
+      <index>654321</index>
+    </address>
+    <phones>
+      <phone>555-12-34</phone>
+    </phones>
+  </person>
+</notebook>
